@@ -106,6 +106,7 @@
     }
     .card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
     .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1rem; }
+    .card-links { display: flex; gap: 1rem; }
     .card a { color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
     footer {
       padding-top: 2rem;
@@ -126,6 +127,7 @@
       <nav>
         <a href="#skills">Ko'nikmalar</a>
         <a href="#projects">Loyihalar</a>
+        <a href="cv.html">Rezyume (CV)</a>
         <a href="mailto:YuMD.xtech@gmail.com">Aloqa</a>
       </nav>
     </header>
@@ -134,13 +136,13 @@
       <div class="hero">
         <span class="badge">Student & Web Developer</span>
         <h1>Zamonaviy veb-saytlar va amaliy raqamli yechimlar quraman.</h1>
- <p>
-          Salom! Men YuMD ekotizimi ostida veb-dasturlash, interfeys dizayni va foydali ochiq kodli loyihalar ustida ishlayotgan talabaman.
+        <p>
+          Salom! Men YuMD ekotizimi ostida veb-dasturlash, interfeys dizayni va ma'lumotlar bazasi bilan ishlaydigan full-stack loyihalar ustida ishlayotgan talabaman.
         </p>
         <div class="actions">
-          <a href="https://github.com" target="_blank" class="btn btn-primary">GitHub Organization</a>
-          <a href="https://github.com" target="_blank" class="btn btn-secondary">Shaxsiy Profil</a>
-          <a href="mailto:YuMD.xtech@gmail.com" class="btn btn-secondary">Xabar yozish</a>
+          <a href="cv.html" class="btn btn-primary">📄 Rezyume (CV)</a>
+          <a href="https://github.com" target="_blank" class="btn btn-secondary">GitHub Profil</a>
+          <a href="https://github.com" target="_blank" class="btn btn-secondary">Organization</a>
         </div>
       </div>
 
@@ -149,11 +151,11 @@
         <div class="skills">
           <div class="skill">HTML5 & CSS3</div>
           <div class="skill">JavaScript</div>
-          <div class="skill">Python</div>
-          <div class="skill">SQL / MySQL</div>
+          <div class="skill">Python (Flask)</div>
+          <div class="skill">SQLite / MySQL</div>
           <div class="skill">Git & GitHub</div>
           <div class="skill">Figma UI/UX</div>
-          <div class="skill">Linux</div>
+          <div class="skill">Render & Vercel</div>
         </div>
       </section>
 
@@ -161,14 +163,19 @@
         <h2>Loyihalar</h2>
         <div class="grid">
           <div class="card">
-            <h3>YuMD Portfolio</h3>
-            <p>Shaxsiy loyihalar va tajribalarni birlashtiruvchi minimalistik veb-platforma.</p>
-            <a href="https://github.com" target="_blank">Kodni ko'rish →</a>
+            <h3>YuMD Med Clinic (Full-Stack)</h3>
+            <p>Shifokorlarni saralash, onlayn qabulga yozilish va Admin Panel tizimiga ega klinika veb-ilovasi.</p>
+            <div class="card-links">
+              <a href="https://bit.ly" target="_blank">Jonli sayt →</a>
+              <a href="https://github.com" target="_blank">GitHub kod →</a>
+            </div>
           </div>
           <div class="card">
-            <h3>Keyingi loyiha (Jarayonda)</h3>
-            <p>Talabalar va dasturchilar uchun yangi amaliy veb-ilova ishlab chiqilmoqda.</p>
-            <a href="https://github.com" target="_blank">GitHub'da kuzatish →</a>
+            <h3>YuMD Veb-Rezyume (CV)</h3>
+            <p>Onlayn ko‘rish va bir bosishda A4 PDF shaklida yuklab olishga moslashtirilgan interaktiv rezyume.</p>
+            <div class="card-links">
+              <a href="cv.html">CV ni ochish →</a>
+            </div>
           </div>
         </div>
       </section>
